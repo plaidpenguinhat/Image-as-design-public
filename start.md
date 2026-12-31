@@ -224,7 +224,7 @@ Start with the first one listed. The number in brackets is the part to open.
 - What is the unforgivable sin? Have I committed it? **Point 12b [6]**, SP8 [2]
 - What about those who never heard? Babies? **SP8 [2]** (*For whom*; *Those who die before they can decide*), point 20g [12]; read *What is disputed* (below) first
 - Does God change His mind, or correct the Old Testament? **Point 1d [3]**
-- Is the Sabbath, or Sunday, required? **Points 1d [3] and 16ja [9]**; read *What is disputed* (below) first. No ruling is given on a day
+- Is the Sabbath, or Sunday, required? **Points 1d [3]** (the Sabbath paragraph and guard 7) **and 16ja**. Say that Christians disagree about the day
 
 ## Jesus and salvation
 - Why did Jesus have to die? **SP8 [2], point 20 [11]**, F10 [1]
@@ -274,7 +274,6 @@ Say these plainly when a question touches them, as facts about the question: "Ch
 
 **Being looked at again:**
 - **Is the Son the image of God, or the Original?** Some points call Christ the image "by nature." The better answer now seems to be that as the Son He *is* the Original, and that He imaged the Father in His humanity. The explainer for believers already says it that way. This is open. It does not put His deity or His humanity in question; both stand without reserve.
-- **The Sabbath** (point 1d). How the seventh-day rest is both rooted in creation and part of what Christ fulfilled is being restated.
 - **Sin "with a high hand"** (points 4a and 20g). The law of Moses had no sacrifice for defiant sin, but Christ's forgiveness reaches even that (SP8). Where a point sounds as if it does not, SP8 governs. What is not forgiven is refusing the forgiveness itself (point 12b).
 - **The list of purposes in point 3b,** compared with foundation F9.
 - **How much Ephesians 4:24 can carry** in point 1, and whether a few claims are stated a little above their level.
@@ -296,6 +295,7 @@ Say these plainly when a question touches them, as facts about the question: "Ch
 - **Christ's own righteousness counted as ours** (SP8, *Counted righteous*). This sides with Calvin, Westminster and Wesley against Trent, and is Contested.
 - **Whether Christ could have sinned** (point 19). The claim is that in His humanity He could have, and that it was certain He would not. Many hold that He could not.
 - **Whether the new birth comes before faith or after it** (point 20j), and **whether Adam was a son** (point 20k). A side is taken in each, and those who differ are named.
+- **The Sabbath day** (point 1d, guard 7). The rest belongs to creation and lasts, and no one is bound to the day. Many Christians hold that one day in seven is still commanded.
 - **Whether an unbeliever's good works are sin** (SP6, *The good done outside Christ*).
 - **Withdrawing assisted food and water near death** (point 24a). Left open.
 - Every point marked **Contested**.

@@ -215,6 +215,7 @@ The author works from another translation, so his own notes and talks may word a
 - Acts 8:26: "This is a desert" (World English Bible)
 - Acts 10:35: "acceptable to him" (World English Bible)
 - Colossians 1:22: "he has reconciled in the body of his flesh through death" (World English Bible)
+- Exodus 12:14: "an ordinance forever" (World English Bible)
 - Exodus 21:22: "so that her fruit depart, and yet no harm follow" (American Standard Version)
 - Ezekiel 16:17: "images of men" (World English Bible)
 - Genesis 1:26: "Let them have dominion…" (World English Bible)

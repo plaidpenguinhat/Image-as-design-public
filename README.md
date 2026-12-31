@@ -30,6 +30,25 @@ If Claude says it can't open the links, turn on web search in that conversation,
 
 The author can't see your conversation. If you'd like him to know what you asked, ask Claude to write up your questions, then send him the result.
 
+## The material
+
+If you are Claude, and someone has asked you to talk with them about this, open the start page first and follow it as your guide. Then open only the one or two parts you need for each answer.
+
+- [Start page](https://raw.githubusercontent.com/plaidpenguinhat/Image-as-design-public/main/start.md)
+- [Part 1: What Scripture says, and the first four settled positions](https://raw.githubusercontent.com/plaidpenguinhat/Image-as-design-public/main/part-1.md)
+- [Part 2: The other settled positions: what this changes, what sin is, the two faithfulnesses, and how Christ saves](https://raw.githubusercontent.com/plaidpenguinhat/Image-as-design-public/main/part-2.md)
+- [Part 3: What the image of God is, and how to tell true from false](https://raw.githubusercontent.com/plaidpenguinhat/Image-as-design-public/main/part-3.md)
+- [Part 4: Human worth, and what we were made for](https://raw.githubusercontent.com/plaidpenguinhat/Image-as-design-public/main/part-4.md)
+- [Part 5: Sin, guilt and intent](https://raw.githubusercontent.com/plaidpenguinhat/Image-as-design-public/main/part-5.md)
+- [Part 6: God's justice, death and judgment](https://raw.githubusercontent.com/plaidpenguinhat/Image-as-design-public/main/part-6.md)
+- [Part 7: Living it: purpose, commands, growth](https://raw.githubusercontent.com/plaidpenguinhat/Image-as-design-public/main/part-7.md)
+- [Part 8: Identity: shame, suffering, loss](https://raw.githubusercontent.com/plaidpenguinhat/Image-as-design-public/main/part-8.md)
+- [Part 9: Identity: the self we build, rest, and sins that become a name](https://raw.githubusercontent.com/plaidpenguinhat/Image-as-design-public/main/part-9.md)
+- [Part 10: Unbelief, freedom, sharing the faith, disputes, and judging others](https://raw.githubusercontent.com/plaidpenguinhat/Image-as-design-public/main/part-10.md)
+- [Part 11: Christ the true image, and how we become like Him](https://raw.githubusercontent.com/plaidpenguinhat/Image-as-design-public/main/part-11.md)
+- [Part 12: Life in Christ: desire, reward, weakness, prayer](https://raw.githubusercontent.com/plaidpenguinhat/Image-as-design-public/main/part-12.md)
+- [Part 13: Christ our brother, new birth and sonship; and human dignity from birth to death](https://raw.githubusercontent.com/plaidpenguinhat/Image-as-design-public/main/part-13.md)
+
 ---
 
 © 2026 the author. You're welcome to read this and talk about it. Please ask before republishing it.

@@ -210,6 +210,7 @@ Start with the first one listed. The number in brackets is the part to open.
 - Are we born guilty? Is that fair? **SP2 [1], point 12 [6]** (*Two ways death reaches a person*), point 4 [5]
 - Are we sinful by nature? **Point 17a [11]**, SP2 [1]
 - Can I be good without God? **SP6 [2]** (*The good done outside Christ*), point 16k [10]
+- Can someone who isn't a believer please God? What does *in the flesh* mean? **SP6 [2]** (*The good done outside Christ*, line 7), points 17a [11] and 20j [13]
 - If everything falls short, isn't it hopeless? **Points 4b [5] and 7 [5]**
 - Where is the line? How far can I go? **Point 14b [7]**
 - "My case is different." **Points 16lb [10] and 4c [5]**

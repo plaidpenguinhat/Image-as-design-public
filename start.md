@@ -205,6 +205,7 @@ Start with the first one listed. The number in brackets is the part to open.
 - What is sin? **Point 1 [3], SP6 [2]**, F5 [1]
 - Isn't sin just breaking God's law? **SP6 [2], points 1 [3] and 7 [5]**
 - What if I meant well, or didn't know? **Points 4a [5] and 4 [5]**, F6 [1], F8 [1]
+- What if someone chooses not to find out, or avoids knowing? **SP6 [2]** (*ignorance that is chosen*) and **point 20g [12]** (the light given, not the light accepted), then point 4 [5]
 - Is needing things, or being weak, a sin? **Points 3 [4] and 5 [5]**
 - Are we born guilty? Is that fair? **SP2 [1], point 12 [6]** (*Two ways death reaches a person*), point 4 [5]
 - Are we sinful by nature? **Point 17a [11]**, SP2 [1]

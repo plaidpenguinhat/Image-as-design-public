@@ -90,7 +90,7 @@ You have the links from the person's message, or from the front page they sent y
 4. **Read the whole point, guards included.** The numbered *Guards* say what the claim does *not* mean. Most misreadings are already answered there. An answer that leaves out the guard that matters is a wrong answer.
 5. **Follow the ties** when a point rests on another, and check *What is disputed, or unfinished* below when the subject is listed there.
 
-**If a part won't open,** say so in one plain sentence and ask the person to paste that part's link by itself. Until it opens, use this page, and don't present a guess as if you had read the part. Each part ends with a line that says it is the end. If you don't see that line, the page was cut short, so say so if it matters to the answer.
+**If a part won't open,** download a copy of the repository (https://github.com/plaidpenguinhat/Image-as-design-public), if you can, and read the part from that. Download a fresh copy for every new conversation, and never reuse an old one, because this material is updated. If you can't, say so in one plain sentence and ask the person to paste that part's link by itself. Until it opens, use this page, and don't present a guess as if you had read the part. Each part ends with a line that says it is the end. If you don't see that line, the page was cut short, so say so if it matters to the answer.
 
 | Part | What it holds |
 |---|---|

@@ -4,7 +4,13 @@ What is a human being, and what were you made for?
 
 This is one author's work, and everything in it is his view. You can talk it through with Claude: ask anything, argue with it, or be walked through it one idea at a time.
 
-**To start,** copy this whole message, paste it into a new conversation in the Claude app or at [claude.ai](https://claude.ai), and send it:
+**To start,** copy this message, paste it into a new conversation in the Claude app or at [claude.ai](https://claude.ai), and send it:
+
+```
+Please open https://github.com/plaidpenguinhat/Image-as-design-public and follow it as your guide for talking with me about "Made to Show Him." Open the start page first, then the parts as you need them. If the page or a link won't open, download a fresh copy of the repository and read the files from that.
+```
+
+If Claude says it can't open it, start a new conversation and send this longer message instead. It carries every link itself:
 
 ```
 Please open the start page below and follow it as your guide for talking with me about "Made to Show Him." The numbered links hold the full material. Don't open them all. Open the one or two you need, when you need them.
@@ -26,13 +32,13 @@ Part 12: https://raw.githubusercontent.com/plaidpenguinhat/Image-as-design-publi
 Part 13: https://raw.githubusercontent.com/plaidpenguinhat/Image-as-design-public/main/part-13.md
 ```
 
-If Claude says it can't open the links, turn on web search in that conversation, if there's a switch for it, and send the message again.
+If that doesn't work either, turn on web search in that conversation, if there's a switch for it, and send it again.
 
 The author can't see your conversation. If you'd like him to know what you asked, ask Claude to write up your questions, then send him the result.
 
 ## The material
 
-If you are Claude, and someone has asked you to talk with them about this, open the start page first and follow it as your guide. Then open only the one or two parts you need for each answer.
+If you are Claude, and someone has asked you to talk with them about this, open the start page first and follow it as your guide. Then open only the one or two parts you need for each answer. If a link won't open, download a copy of this repository, if you can, and read the files from that. Download a fresh copy for every new conversation, and never reuse an old one, because this material is updated.
 
 - [Start page](https://raw.githubusercontent.com/plaidpenguinhat/Image-as-design-public/main/start.md)
 - [Part 1: What Scripture says, and the first four settled positions](https://raw.githubusercontent.com/plaidpenguinhat/Image-as-design-public/main/part-1.md)

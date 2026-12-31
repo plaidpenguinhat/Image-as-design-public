@@ -15,6 +15,8 @@ Before you answer each question, open the part that start.md points you to and r
 
 If you can't open a file, download a fresh copy of the repository. If you can't do that either, tell me and stop.
 
+Explain it directly, as true. Don't keep saying "the teaching says" or "the author says." Don't bring in Bible passages the parts don't use, unless you say you're adding them.
+
 End each answer with the part and point you used, like this: (Part 5, point 4a)
 ```
 
@@ -28,6 +30,8 @@ Before you say anything else, open start.md, the first link below, and follow it
 Before you answer each question, open the part that start.md points you to and read the whole point. Don't answer from memory, or from what you already know about Christianity. If the answer isn't there, say so.
 
 If you can't open a file, download a fresh copy of the repository. If you can't do that either, tell me and stop.
+
+Explain it directly, as true. Don't keep saying "the teaching says" or "the author says." Don't bring in Bible passages the parts don't use, unless you say you're adding them.
 
 End each answer with the part and point you used, like this: (Part 5, point 4a)
 

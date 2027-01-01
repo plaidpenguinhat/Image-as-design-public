@@ -274,7 +274,7 @@ Say these plainly when a question touches them, as facts about the question: "Ch
 
 **Being looked at again:**
 - **Is the Son the image of God, or the Original?** Some points call Christ the image "by nature." The better answer now seems to be that as the Son He *is* the Original, and that He imaged the Father in His humanity. The explainer for believers already says it that way. This is open. It does not put His deity or His humanity in question; both stand without reserve.
-- **How much Ephesians 4:24 can carry** in point 1, and whether a few claims are stated a little above their level.
+- **How much Ephesians 4:24 can carry** in point 1.
 - **The word "restored" in point 6a.** The settled position is that salvation goes *past* what Adam had (SP4, point 20j).
 - **Whether the pull toward sin is itself sin** (point 20d). A side is taken in a very old dispute, and it may need to be flagged more clearly.
 - **SP2, guard 7, and whether salvation can be lost.** No side is meant to be taken.

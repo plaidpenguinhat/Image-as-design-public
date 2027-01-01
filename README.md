@@ -77,6 +77,6 @@ If you are an AI assistant, and someone has asked you to talk with them about th
 
 ---
 
-© 2026 the author. You're welcome to read this and talk about it. Please ask before republishing it.
+© 2027 the author. You're welcome to read this and talk about it. Please ask before republishing it.
 
 Scripture quotations are from the Berean Standard Bible and other public-domain translations.

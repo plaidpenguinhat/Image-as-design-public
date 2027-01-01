@@ -277,7 +277,6 @@ Say these plainly when a question touches them, as facts about the question: "Ch
 - **How much Ephesians 4:24 can carry** in point 1.
 - **The word "restored" in point 6a.** The settled position is that salvation goes *past* what Adam had (SP4, point 20j).
 - **Whether the pull toward sin is itself sin** (point 20d). A side is taken in a very old dispute, and it may need to be flagged more clearly.
-- **SP2, guard 7, and whether salvation can be lost.** No side is meant to be taken.
 
 **Still being researched, with no position:**
 - What John 9:3 says about *why* a person is disabled. Point 22 uses the verse only to say that God's work can be seen in such a life.
